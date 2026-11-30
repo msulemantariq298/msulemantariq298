@@ -1,0 +1,9 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 68" width="440" height="68" role="img" aria-label="Email">
+  <rect x="0.5" y="0.5" width="439" height="67" rx="12" fill="#111113" stroke="#27272A" stroke-width="1"/>
+  <g transform="translate(22, 22)" fill="none" stroke="#FAFAFA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+  </g>
+  <text x="58" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAFAFA">Email</text>
+  <text x="58" y="49" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#71717A">msulemantariq298@gmail.com</text>
+  <text x="410" y="39" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="16" fill="#A1A1AA">&#x2197;</text>
+</svg>

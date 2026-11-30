@@ -1,0 +1,16 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Muhammad Suleman Tariq — Computer Science student at NUST, Full-Stack and Systems Developer">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#27272A" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="219" rx="14" fill="#09090B" stroke="#27272A" stroke-width="1"/>
+  <rect x="1" y="1" width="898" height="218" rx="13" fill="url(#grid)" opacity="0.55"/>
+  <line x1="36" y1="54" x2="864" y2="54" stroke="#27272A" stroke-width="1"/>
+  <text x="36" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.8" fill="#71717A">NUST · COMPUTER SCIENCE · ISLAMABAD</text>
+  <circle cx="716" cy="30" r="3.5" fill="#FAFAFA"/>
+  <text x="728" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#A1A1AA">OPEN TO COLLAB</text>
+  <text x="36" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-1.0" fill="#FAFAFA">Muhammad Suleman Tariq</text>
+  <text x="36" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#A1A1AA">Computer Science student at NUST · Full-Stack &amp; Systems Developer</text>
+  <text x="36" y="184" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#71717A">Building production web apps, endpoint security tools, and networked systems.</text>
+</svg>

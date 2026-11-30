@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 184" width="440" height="184" role="img" aria-label="Multiplayer Matchmaking">
+  <rect x="0.5" y="0.5" width="439" height="183" rx="14" fill="#111113" stroke="#27272A" stroke-width="1"/>
+  <text x="24" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.5" fill="#71717A">SYSTEMS · OBJECT-ORIENTED</text>
+  <text x="416" y="32" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="15" fill="#A1A1AA">&#x2197;</text>
+  <text x="24" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.4" fill="#FAFAFA">Multiplayer Matchmaking</text>
+  <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#A1A1AA">Console matchmaking engine simulating real-</text>
+  <text x="24" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#A1A1AA">world skill &amp; lobby pairing logic.</text>
+  <rect x="24" y="136" width="46" height="24" rx="6" fill="#18181B" stroke="#27272A" stroke-width="0.8"/>
+  <text x="47" y="152" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#E4E4E7">Java</text>
+  <rect x="78" y="136" width="44" height="24" rx="6" fill="#18181B" stroke="#27272A" stroke-width="0.8"/>
+  <text x="100" y="152" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#E4E4E7">OOP</text>
+  <rect x="130" y="136" width="123" height="24" rx="6" fill="#18181B" stroke="#27272A" stroke-width="0.8"/>
+  <text x="191.5" y="152" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#E4E4E7">Data Structures</text>
+</svg>

@@ -1,0 +1,16 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 184" width="440" height="184" role="img" aria-label="Velora">
+  <rect x="0.5" y="0.5" width="439" height="183" rx="14" fill="#111113" stroke="#27272A" stroke-width="1"/>
+  <text x="24" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.5" fill="#71717A">FULL-STACK · E-COMMERCE</text>
+  <text x="416" y="32" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="15" fill="#A1A1AA">&#x2197;</text>
+  <text x="24" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.4" fill="#FAFAFA">Velora</text>
+  <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#A1A1AA">Modern jewelry storefront, custom design</text>
+  <text x="24" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#A1A1AA">builder, and full admin analytics dashboard.</text>
+  <rect x="24" y="136" width="67" height="24" rx="6" fill="#18181B" stroke="#27272A" stroke-width="0.8"/>
+  <text x="57.5" y="152" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#E4E4E7">Next.js</text>
+  <rect x="99" y="136" width="88" height="24" rx="6" fill="#18181B" stroke="#27272A" stroke-width="0.8"/>
+  <text x="143" y="152" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#E4E4E7">TypeScript</text>
+  <rect x="195" y="136" width="74" height="24" rx="6" fill="#18181B" stroke="#27272A" stroke-width="0.8"/>
+  <text x="232" y="152" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#E4E4E7">Supabase</text>
+  <rect x="277" y="136" width="67" height="24" rx="6" fill="#18181B" stroke="#27272A" stroke-width="0.8"/>
+  <text x="310.5" y="152" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#E4E4E7">Zustand</text>
+</svg>

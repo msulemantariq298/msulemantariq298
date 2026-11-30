@@ -1,0 +1,16 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 184" width="440" height="184" role="img" aria-label="USB-Analyzer">
+  <rect x="0.5" y="0.5" width="439" height="183" rx="14" fill="#111113" stroke="#27272A" stroke-width="1"/>
+  <text x="24" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.5" fill="#71717A">SYSTEMS &amp; SECURITY · ENDPOINT DEFENSE</text>
+  <text x="416" y="32" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="15" fill="#A1A1AA">&#x2197;</text>
+  <text x="24" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.4" fill="#FAFAFA">USB-Analyzer</text>
+  <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#A1A1AA">Real-time USB monitoring, BadUSB keystroke</text>
+  <text x="24" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#A1A1AA">defense &amp; malware inspection for Win/Linux.</text>
+  <rect x="24" y="136" width="60" height="24" rx="6" fill="#18181B" stroke="#27272A" stroke-width="0.8"/>
+  <text x="54" y="152" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#E4E4E7">Python</text>
+  <rect x="92" y="136" width="67" height="24" rx="6" fill="#18181B" stroke="#27272A" stroke-width="0.8"/>
+  <text x="125.5" y="152" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#E4E4E7">FastAPI</text>
+  <rect x="167" y="136" width="88" height="24" rx="6" fill="#18181B" stroke="#27272A" stroke-width="0.8"/>
+  <text x="211" y="152" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#E4E4E7">SQLite WAL</text>
+  <rect x="263" y="136" width="81" height="24" rx="6" fill="#18181B" stroke="#27272A" stroke-width="0.8"/>
+  <text x="303.5" y="152" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#E4E4E7">WebSocket</text>
+</svg>

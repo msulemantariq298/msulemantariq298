@@ -1,0 +1,16 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 184" width="440" height="184" role="img" aria-label="NuSoc">
+  <rect x="0.5" y="0.5" width="439" height="183" rx="14" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="24" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.5" fill="#71717A">FLAGSHIP · LIVE ON VERCEL</text>
+  <text x="416" y="32" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="15" fill="#52525B">&#x2197;</text>
+  <text x="24" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.4" fill="#09090B">NuSoc</text>
+  <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#52525B">NUST society &amp; campus hub built for student</text>
+  <text x="24" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#52525B">communities, events, and discovery.</text>
+  <rect x="24" y="136" width="67" height="24" rx="6" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="0.8"/>
+  <text x="57.5" y="152" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#18181B">Next.js</text>
+  <rect x="99" y="136" width="88" height="24" rx="6" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="0.8"/>
+  <text x="143" y="152" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#18181B">TypeScript</text>
+  <rect x="195" y="136" width="74" height="24" rx="6" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="0.8"/>
+  <text x="232" y="152" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#18181B">Tailwind</text>
+  <rect x="277" y="136" width="60" height="24" rx="6" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="0.8"/>
+  <text x="307" y="152" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#18181B">Vercel</text>
+</svg>
