@@ -1,0 +1,190 @@
+"""Generate adaptive monochrome (dark + light) animated SVG assets for msulemantariq298."""
+
+from pathlib import Path
+from xml.sax.saxutils import escape
+
+OUT_DIR = Path(__file__).parent / "assets"
+OUT_DIR.mkdir(parents=True, exist_ok=True)
+
+THEMES = {
+    "dark": {
+        "bg": "#09090B",
+        "card": "#111113",
+        "border": "#27272A",
+        "ink": "#FAFAFA",
+        "muted": "#A1A1AA",
+        "subtle": "#71717A",
+        "pill_bg": "#18181B",
+        "pill_ink": "#E4E4E7",
+    },
+    "light": {
+        "bg": "#FFFFFF",
+        "card": "#FAFAFA",
+        "border": "#E4E4E7",
+        "ink": "#09090B",
+        "muted": "#52525B",
+        "subtle": "#71717A",
+        "pill_bg": "#F4F4F5",
+        "pill_ink": "#18181B",
+    },
+}
+
+FONT_SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif"
+FONT_MONO = "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace"
+
+REDUCED_MOTION = "@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }"
+
+
+def write_svg(name: str, mode: str, content: str) -> None:
+    (OUT_DIR / f"{name}-{mode}.svg").write_text(content.strip() + "\n", encoding="utf-8")
+
+
+def render_hero(t: dict) -> str:
+    return f"""
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Muhammad Suleman Tariq — Computer Science student at NUST, Full-Stack and Systems Developer">
+  <style>
+    @keyframes pulseDot {{ 0%, 100% {{ opacity: 1; }} 50% {{ opacity: 0.25; }} }}
+    @keyframes fadeUp {{ from {{ opacity: 0; transform: translateY(4px); }} to {{ opacity: 1; transform: translateY(0); }} }}
+    @keyframes scanLine {{ 0% {{ transform: translateX(-180px); opacity: 0; }} 20%, 80% {{ opacity: 0.85; }} 100% {{ transform: translateX(880px); opacity: 0; }} }}
+    .dot {{ animation: pulseDot 2.6s ease-in-out infinite; }}
+    .title {{ animation: fadeUp 0.6s ease-out both; }}
+    .sub {{ animation: fadeUp 0.7s ease-out 0.1s both; }}
+    .scan {{ animation: scanLine 7s ease-in-out infinite; }}
+    {REDUCED_MOTION}
+  </style>
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="{t['border']}" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="{t['ink']}" stop-opacity="0"/>
+      <stop offset="50%" stop-color="{t['ink']}" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="{t['ink']}" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="divider-clip"><rect x="36" y="53" width="828" height="2"/></clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="219" rx="14" fill="{t['bg']}" stroke="{t['border']}" stroke-width="1"/>
+  <rect x="1" y="1" width="898" height="218" rx="13" fill="url(#grid)" opacity="0.55"/>
+  <line x1="36" y1="54" x2="864" y2="54" stroke="{t['border']}" stroke-width="1"/>
+  <g clip-path="url(#divider-clip)"><rect class="scan" x="0" y="53" width="160" height="2" fill="url(#sweep)"/></g>
+
+  <text x="36" y="34" font-family="{FONT_MONO}" font-size="11" letter-spacing="1.8" fill="{t['subtle']}">NUST · COMPUTER SCIENCE · ISLAMABAD</text>
+
+  <circle class="dot" cx="716" cy="30" r="3.5" fill="{t['ink']}"/>
+  <text x="728" y="34" font-family="{FONT_MONO}" font-size="11" letter-spacing="1.4" fill="{t['muted']}">OPEN TO COLLAB</text>
+
+  <text class="title" x="36" y="112" font-family="{FONT_SANS}" font-size="38" font-weight="700" letter-spacing="-1.0" fill="{t['ink']}">Muhammad Suleman Tariq</text>
+  <text class="sub" x="36" y="146" font-family="{FONT_SANS}" font-size="17" font-weight="500" fill="{t['muted']}">Computer Science student at NUST · Full-Stack &amp; Systems Developer</text>
+  <text class="sub" x="36" y="184" font-family="{FONT_MONO}" font-size="12.5" fill="{t['subtle']}">Building production web apps, endpoint security tools, and networked systems.</text>
+</svg>
+"""
+
+
+def render_link_card(label: str, sublabel: str, icon_path: str, t: dict) -> str:
+    return f"""
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 68" width="440" height="68" role="img" aria-label="{escape(label)}">
+  <rect x="0.5" y="0.5" width="439" height="67" rx="12" fill="{t['card']}" stroke="{t['border']}" stroke-width="1"/>
+  <g transform="translate(22, 22)" fill="none" stroke="{t['ink']}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    {icon_path}
+  </g>
+  <text x="58" y="31" font-family="{FONT_SANS}" font-size="15" font-weight="600" fill="{t['ink']}">{escape(label)}</text>
+  <text x="58" y="49" font-family="{FONT_MONO}" font-size="11.5" fill="{t['subtle']}">{escape(sublabel)}</text>
+  <text x="410" y="39" text-anchor="end" font-family="{FONT_MONO}" font-size="16" fill="{t['muted']}">&#x2197;</text>
+</svg>
+"""
+
+
+def project_micro_svg(slug: str, t: dict) -> tuple[str, str]:
+    """Return (css, svg_group) placed at top-right (348, 24) without overlapping text."""
+    ink, muted, border = t["ink"], t["muted"], t["border"]
+    if slug == "p-nusoc":
+        css = "@keyframes nPulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } } .n1{animation:nPulse 3s ease-in-out 0s infinite} .n2{animation:nPulse 3s ease-in-out .6s infinite} .n3{animation:nPulse 3s ease-in-out 1.2s infinite} .n4{animation:nPulse 3s ease-in-out 1.8s infinite}"
+        g = f'<g transform="translate(344, 22)"><line x1="6" y1="14" x2="20" y2="6" stroke="{border}" stroke-width="1.2"/><line x1="20" y1="6" x2="36" y2="16" stroke="{border}" stroke-width="1.2"/><line x1="6" y1="14" x2="22" y2="24" stroke="{border}" stroke-width="1.2"/><line x1="22" y1="24" x2="36" y2="16" stroke="{border}" stroke-width="1.2"/><circle class="n1" cx="6" cy="14" r="3" fill="{ink}"/><circle class="n2" cx="20" cy="6" r="3" fill="{ink}"/><circle class="n3" cx="36" cy="16" r="3" fill="{ink}"/><circle class="n4" cx="22" cy="24" r="3" fill="{ink}"/></g>'
+        return css, g
+    if slug == "p-dukaanos":
+        css = "@keyframes blk { 0%, 100% { opacity: 0.3; } 40% { opacity: 1; } } .b1{animation:blk 3.2s ease-in-out 0s infinite} .b2{animation:blk 3.2s ease-in-out .7s infinite} .b3{animation:blk 3.2s ease-in-out 1.4s infinite}"
+        g = f'<g transform="translate(342, 24)"><line x1="10" y1="10" x2="36" y2="10" stroke="{border}" stroke-width="1.2"/><rect class="b1" x="2" y="5" width="10" height="10" rx="2" fill="none" stroke="{ink}" stroke-width="1.4"/><rect class="b2" x="18" y="5" width="10" height="10" rx="2" fill="none" stroke="{ink}" stroke-width="1.4"/><rect class="b3" x="34" y="5" width="10" height="10" rx="2" fill="{ink}"/></g>'
+        return css, g
+    if slug == "p-usb":
+        css = "@keyframes bar { 0%, 100% { transform: scaleY(0.35); opacity: 0.4; } 50% { transform: scaleY(1); opacity: 1; } } .w1,.w2,.w3,.w4,.w5{transform-box:fill-box;transform-origin:bottom} .w1{animation:bar 1.8s ease-in-out 0s infinite} .w2{animation:bar 1.8s ease-in-out .2s infinite} .w3{animation:bar 1.8s ease-in-out .4s infinite} .w4{animation:bar 1.8s ease-in-out .6s infinite} .w5{animation:bar 1.8s ease-in-out .8s infinite}"
+        g = f'<g transform="translate(346, 22)"><rect class="w1" x="0" y="8" width="4" height="14" rx="1.5" fill="{ink}"/><rect class="w2" x="8" y="4" width="4" height="18" rx="1.5" fill="{ink}"/><rect class="w3" x="16" y="0" width="4" height="22" rx="1.5" fill="{ink}"/><rect class="w4" x="24" y="6" width="4" height="16" rx="1.5" fill="{ink}"/><rect class="w5" x="32" y="10" width="4" height="12" rx="1.5" fill="{ink}"/></g>'
+        return css, g
+    if slug == "p-velora":
+        css = "@keyframes gem { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } } .g1{animation:gem 3.6s ease-in-out 0s infinite} .g2{animation:gem 3.6s ease-in-out 1.2s infinite}"
+        g = f'<g transform="translate(348, 22)" fill="none" stroke-width="1.3"><polygon class="g1" points="16,2 28,10 16,24 4,10" stroke="{ink}"/><polyline class="g2" points="4,10 28,10" stroke="{muted}"/><polyline class="g2" points="10,2 16,10 22,2" stroke="{muted}"/></g>'
+        return css, g
+    if slug == "p-madni":
+        css = "@keyframes pkt { 0% { transform: translateX(0px); opacity: 0; } 20%, 80% { opacity: 1; } 100% { transform: translateX(28px); opacity: 0; } } .pkt{animation:pkt 2.4s ease-in-out infinite}"
+        g = f'<g transform="translate(344, 26)"><line x1="6" y1="8" x2="36" y2="8" stroke="{border}" stroke-width="1.3"/><circle cx="6" cy="8" r="3.5" fill="none" stroke="{ink}" stroke-width="1.3"/><circle cx="36" cy="8" r="3.5" fill="none" stroke="{ink}" stroke-width="1.3"/><circle class="pkt" cx="7" cy="8" r="2.2" fill="{ink}"/></g>'
+        return css, g
+    # p-matchmaking
+    css = "@keyframes pairL { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(6px); } } @keyframes pairR { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(-6px); } } .pl{animation:pairL 2.6s ease-in-out infinite} .pr{animation:pairR 2.6s ease-in-out infinite}"
+    g = f'<g transform="translate(344, 26)"><circle class="pl" cx="8" cy="8" r="3.5" fill="{ink}"/><circle cx="21" cy="8" r="2.5" fill="none" stroke="{muted}" stroke-width="1.2"/><circle class="pr" cx="34" cy="8" r="3.5" fill="{ink}"/></g>'
+    return css, g
+
+
+def render_project_card(slug: str, tag: str, title: str, line1: str, line2: str, stack: list[str], t: dict) -> str:
+    pills_svg = []
+    x = 24
+    for item in stack:
+        w = max(44, len(item) * 7 + 18)
+        pills_svg.append(
+            f'<rect x="{x}" y="136" width="{w}" height="24" rx="6" fill="{t["pill_bg"]}" stroke="{t["border"]}" stroke-width="0.8"/>'
+            f'<text x="{x + w / 2:.1f}" y="152" text-anchor="middle" font-family="{FONT_MONO}" font-size="11" fill="{t["pill_ink"]}">{escape(item)}</text>'
+        )
+        x += w + 8
+
+    css, micro = project_micro_svg(slug, t)
+    return f"""
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 184" width="440" height="184" role="img" aria-label="{escape(title)}">
+  <style>{css} {REDUCED_MOTION}</style>
+  <rect x="0.5" y="0.5" width="439" height="183" rx="14" fill="{t['card']}" stroke="{t['border']}" stroke-width="1"/>
+  <text x="24" y="30" font-family="{FONT_MONO}" font-size="10.5" letter-spacing="1.5" fill="{t['subtle']}">{escape(tag)}</text>
+  {micro}
+  <text x="416" y="32" text-anchor="end" font-family="{FONT_MONO}" font-size="15" fill="{t['muted']}">&#x2197;</text>
+  <text x="24" y="64" font-family="{FONT_SANS}" font-size="21" font-weight="700" letter-spacing="-0.4" fill="{t['ink']}">{escape(title)}</text>
+  <text x="24" y="92" font-family="{FONT_SANS}" font-size="13.5" fill="{t['muted']}">{escape(line1)}</text>
+  <text x="24" y="112" font-family="{FONT_SANS}" font-size="13.5" fill="{t['muted']}">{escape(line2)}</text>
+  {''.join(pills_svg)}
+</svg>
+"""
+
+
+def render_footer(t: dict) -> str:
+    return f"""
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 56" width="900" height="56" role="img" aria-label="Footer">
+  <rect x="0.5" y="0.5" width="899" height="55" rx="12" fill="{t['card']}" stroke="{t['border']}" stroke-width="1"/>
+  <text x="28" y="33" font-family="{FONT_MONO}" font-size="11.5" fill="{t['subtle']}">msulemantariq298 · NUST</text>
+  <text x="872" y="33" text-anchor="end" font-family="{FONT_MONO}" font-size="11.5" fill="{t['muted']}">Build with clarity. Ship with precision.</text>
+</svg>
+"""
+
+
+PROJECTS = [
+    ("p-nusoc", "FLAGSHIP · LIVE ON VERCEL", "NuSoc", "NUST society & campus hub built for student", "communities, events, and discovery.", ["Next.js", "TypeScript", "Tailwind", "Vercel"]),
+    ("p-dukaanos", "GDGOC NUST × CYE 2026 · FINTECH", "DukaanOS", "Zero-literacy financial compiler with SHA-256", "hash-chained double-entry Postgres ledgers.", ["Next.js", "PostgreSQL", "Ed25519", "AI"]),
+    ("p-usb", "SYSTEMS & SECURITY · ENDPOINT DEFENSE", "USB-Analyzer", "Real-time USB monitoring, BadUSB keystroke", "defense & malware inspection for Win/Linux.", ["Python", "FastAPI", "SQLite WAL", "WebSocket"]),
+    ("p-velora", "FULL-STACK · E-COMMERCE", "Velora", "Modern jewelry storefront, custom design", "builder, and full admin analytics dashboard.", ["Next.js", "TypeScript", "Supabase", "Zustand"]),
+    ("p-madni", "COMPUTER NETWORKS · LIVE ON VERCEL", "Madni Mehfil", "Networked web application engineered as part", "of Computer Networks coursework.", ["Web", "Networking", "Vercel"]),
+    ("p-matchmaking", "SYSTEMS · OBJECT-ORIENTED", "Multiplayer Matchmaking", "Console matchmaking engine simulating real-", "world skill & lobby pairing logic.", ["Java", "OOP", "Data Structures"]),
+]
+
+LINK_ICONS = {
+    "c-linkedin": ("LinkedIn", "linkedin.com/in/muhammad-suleman-tariq", '<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>'),
+    "c-email": ("Email", "msulemantariq298@gmail.com", '<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>'),
+}
+
+
+def main() -> None:
+    for mode, theme in THEMES.items():
+        write_svg("hero", mode, render_hero(theme))
+        write_svg("footer", mode, render_footer(theme))
+        for key, (label, sub, icon) in LINK_ICONS.items():
+            write_svg(key, mode, render_link_card(label, sub, icon, theme))
+        for slug, tag, title, l1, l2, stack in PROJECTS:
+            write_svg(slug, mode, render_project_card(slug, tag, title, l1, l2, stack, theme))
+    print(f"Generated {len(list(OUT_DIR.glob('*.svg')))} SVG files in {OUT_DIR}")
+
+
+if __name__ == "__main__":
+    main()

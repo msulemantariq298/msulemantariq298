@@ -1,6 +1,8 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 184" width="440" height="184" role="img" aria-label="DukaanOS">
+  <style>@keyframes blk { 0%, 100% { opacity: 0.3; } 40% { opacity: 1; } } .b1{animation:blk 3.2s ease-in-out 0s infinite} .b2{animation:blk 3.2s ease-in-out .7s infinite} .b3{animation:blk 3.2s ease-in-out 1.4s infinite} @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }</style>
   <rect x="0.5" y="0.5" width="439" height="183" rx="14" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
   <text x="24" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.5" fill="#71717A">GDGOC NUST × CYE 2026 · FINTECH</text>
+  <g transform="translate(342, 24)"><line x1="10" y1="10" x2="36" y2="10" stroke="#E4E4E7" stroke-width="1.2"/><rect class="b1" x="2" y="5" width="10" height="10" rx="2" fill="none" stroke="#09090B" stroke-width="1.4"/><rect class="b2" x="18" y="5" width="10" height="10" rx="2" fill="none" stroke="#09090B" stroke-width="1.4"/><rect class="b3" x="34" y="5" width="10" height="10" rx="2" fill="#09090B"/></g>
   <text x="416" y="32" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="15" fill="#52525B">&#x2197;</text>
   <text x="24" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.4" fill="#09090B">DukaanOS</text>
   <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#52525B">Zero-literacy financial compiler with SHA-256</text>

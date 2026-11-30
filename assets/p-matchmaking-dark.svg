@@ -1,6 +1,8 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 184" width="440" height="184" role="img" aria-label="Multiplayer Matchmaking">
+  <style>@keyframes pairL { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(6px); } } @keyframes pairR { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(-6px); } } .pl{animation:pairL 2.6s ease-in-out infinite} .pr{animation:pairR 2.6s ease-in-out infinite} @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }</style>
   <rect x="0.5" y="0.5" width="439" height="183" rx="14" fill="#111113" stroke="#27272A" stroke-width="1"/>
   <text x="24" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.5" fill="#71717A">SYSTEMS · OBJECT-ORIENTED</text>
+  <g transform="translate(344, 26)"><circle class="pl" cx="8" cy="8" r="3.5" fill="#FAFAFA"/><circle cx="21" cy="8" r="2.5" fill="none" stroke="#A1A1AA" stroke-width="1.2"/><circle class="pr" cx="34" cy="8" r="3.5" fill="#FAFAFA"/></g>
   <text x="416" y="32" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="15" fill="#A1A1AA">&#x2197;</text>
   <text x="24" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.4" fill="#FAFAFA">Multiplayer Matchmaking</text>
   <text x="24" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#A1A1AA">Console matchmaking engine simulating real-</text>
