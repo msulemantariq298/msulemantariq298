@@ -4,7 +4,11 @@
 
 <p align="center"><a href="https://suleman-portfolio-tan.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/c-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/c-portfolio-light.svg" /><img src="assets/c-portfolio-dark.svg" alt="Portfolio" width="32.6%" /></picture></a>&#8203;<a href="https://www.linkedin.com/in/muhammad-suleman-tariq-ab32a9328/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/c-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/c-linkedin-light.svg" /><img src="assets/c-linkedin-dark.svg" alt="LinkedIn" width="32.6%" /></picture></a>&#8203;<a href="mailto:msulemantariq298@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/c-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/c-email-light.svg" /><img src="assets/c-email-dark.svg" alt="Email" width="32.6%" /></picture></a></p>
 
-<p align="center">Salam, I’m Suleman. I’m studying Computer Science at NUST in Islamabad (BSCS, 2025–2029).<br/>I build full-stack applications and work with computer vision. Game development is my favorite part of programming.</p>
+<p align="center">I'm a Computer Science student at NUST with a passion for game development, software engineering and creative problem-solving.
+
+I build full-stack applications, explore artificial intelligence and computer vision, and enjoy learning how complex systems work. I'm particularly interested in combining technical precision with creative thinking to build meaningful digital experiences.
+
+Currently open to software engineering internships and open-source collaborations.</p>
 
 <h2 align="center">Selected Work</h2>
 
