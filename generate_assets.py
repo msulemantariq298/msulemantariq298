@@ -186,7 +186,77 @@ LINK_ICONS = {
 }
 
 
+INTRO = ["I'm a Computer Science student at NUST with a passion for game development, software "
+ 'engineering and creative problem-solving.',
+ 'I build full-stack applications, explore artificial intelligence and computer vision, and '
+ "enjoy learning how complex systems work. I'm particularly interested in combining technical "
+ 'precision with creative thinking to build meaningful digital experiences.',
+ 'Currently open to software engineering internships and open-source collaborations.']
+SKILLS = [('Programming', 'TypeScript · JavaScript · Python · C++ · Java · SQL'),
+ ('Frontend', 'React · Next.js · Tailwind CSS · Zustand · HTML · CSS'),
+ ('Backend & data', 'FastAPI · Node.js · WebSockets · PostgreSQL · SQLite · Supabase'),
+ ('Game development', 'raylib · Game loops · Collision detection · Multiplayer matchmaking'),
+ ('Computer vision', 'OpenCV · YOLO · BoT-SORT · ByteTrack · Optical flow'),
+ ('DevOps & tools', 'Docker · Docker Compose · GitHub Actions · Git · Linux · Vercel')]
+BUTTONS = [('source', 'DukaanOS source', 290),
+ ('demo', 'Watch the demo', 290),
+ ('results', 'CYE 2026 leaderboard', 290),
+ ('studies', 'Explore all eight case studies', 440),
+ ('credentials', 'Certificates', 440)]
+
+
+# The same dark panels are used in both GitHub color modes.
+def panel(name, width, height, label, body):
+    t = THEMES["dark"]
+    write_svg(name, "dark", f"""
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" role="img">
+  <title>{escape(label)}</title>
+  <rect x=".5" y=".5" width="{width-1}" height="{height-1}" rx="14" fill="{t['card']}" stroke="{t['border']}"/>
+  {body}
+</svg>""")
+
+
+def line(x, y, text, size=17, color="#D4D4D8", weight=400, mono=False, anchor="start"):
+    font = FONT_MONO if mono else FONT_SANS
+    return f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-family="{font}" font-size="{size}" font-weight="{weight}" fill="{color}">{escape(text)}</text>'
+
+
+def band(title, number, extra):
+    return (line(30, 41, number, 14, "#A1A1AA", 500, True)
+            + line(76, 43, title, 24, "#FAFAFA", 650)
+            + line(870, 41, extra, 13, "#A1A1AA", 500, True, "end"))
+
+
+def render_panels():
+    import textwrap
+    about = band("About me", "01", "NUST / 2029")
+    y = 83
+    for paragraph in INTRO:
+        for row in textwrap.wrap(paragraph, width=89, break_on_hyphens=False):
+            about += line(30, y, row, 18)
+            y += 26
+        y += 10
+    panel("about", 900, y-6, "About me", about)
+    for name, title, number in [("selected", "Selected Work", "02"), ("more", "More Projects", "03")]:
+        panel(name, 900, 70, title, band(title, number, "04 PROJECTS"))
+    stack = band("Engineering stack", "04", "SKILLS / TOOLS")
+    for i, (category, skills) in enumerate(SKILLS):
+        y = 66 + i*50
+        stack += f'<path d="M30 {y}H870" stroke="#2D2D31"/>'
+        stack += line(30, y+31, category, 17, "#FAFAFA", 600)
+        stack += line(235, y+31, skills, 16.5)
+    panel("stack", 900, y+63, "Engineering stack", stack)
+    for key, title, width in BUTTONS:
+        arrow = f'<path d="M{width-39} 35l12-12m-12 0h12v12" fill="none" stroke="#D4D4D8" stroke-width="1.7"/>'
+        panel(key, width, 58, title, line(22, 35, title, 16, "#E4E4E7", 600)+arrow)
+    contact = band("Right now", "05", "GET IN TOUCH ↗")
+    contact += line(30, 81, "I’m looking for a software engineering internship and welcome open-source collaborations.", 18)
+    contact += line(30, 110, "If you’re working on games, web apps or computer vision, get in touch.", 18)
+    panel("contact", 900, 140, "Right now", contact)
+
+
 def main() -> None:
+    render_panels()
     for mode, theme in THEMES.items():
         write_svg("hero", mode, render_hero(theme))
         write_svg("footer", mode, render_footer(theme))
