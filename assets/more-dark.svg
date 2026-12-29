@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 70" width="900" height="70" role="img">
-  <title>More Projects</title>
-  <rect x=".5" y=".5" width="899" height="69" rx="14" fill="#111113" stroke="#27272A"/>
-  <text x="30" y="41" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="14" font-weight="500" fill="#A1A1AA">03</text><text x="76" y="43" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="650" fill="#FAFAFA">More Projects</text><text x="870" y="41" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#A1A1AA">04 PROJECTS</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="68" viewBox="0 0 900 68" role="img">
+<title>More projects</title>
+<rect x="0.5" y=".5" width="899" height="67" rx="12" fill="#0B0C0F" stroke="#2A2D33"/>
+<text x="32" y="40" text-anchor="start" font-family="Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="400" fill="#A5ACB8">03</text><text x="70" y="42" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#F6F7F9">More projects</text><text x="868" y="40" text-anchor="end" font-family="Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#A5ACB8">04 PROJECTS</text>
 </svg>

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 58" width="290" height="58" role="img">
-  <title>Watch the demo</title>
-  <rect x=".5" y=".5" width="289" height="57" rx="14" fill="#111113" stroke="#27272A"/>
-  <text x="22" y="35" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#E4E4E7">Watch the demo</text><path d="M251 35l12-12m-12 0h12v12" fill="none" stroke="#D4D4D8" stroke-width="1.7"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="62" viewBox="0 0 300 62" role="img">
+<title>Watch demo</title>
+<rect x="3.5" y=".5" width="293" height="61" rx="12" fill="#111317" stroke="#2A2D33"/>
+<path d="M6 3l14 9-14 9z" transform="translate(29 20) scale(0.9167)" fill="none" stroke="#F6F7F9" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/><text x="67" y="37" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#F6F7F9">Watch demo</text><path d="M5 19 19 5M5 5h14v14" transform="translate(253 21) scale(0.8333)" fill="none" stroke="#A5ACB8" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>

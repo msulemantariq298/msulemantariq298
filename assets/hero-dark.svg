@@ -1,36 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Muhammad Suleman Tariq — Software developer and BS Computer Science student at NUST">
-  <style>
-    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
-    @keyframes fadeUp { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
-    @keyframes scanLine { 0% { transform: translateX(-180px); opacity: 0; } 20%, 80% { opacity: 0.85; } 100% { transform: translateX(880px); opacity: 0; } }
-    .dot { animation: pulseDot 2.6s ease-in-out infinite; }
-    .title { animation: fadeUp 0.6s ease-out both; }
-    .sub { animation: fadeUp 0.7s ease-out 0.1s both; }
-    .scan { animation: scanLine 7s ease-in-out infinite; }
-    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }
-  </style>
-  <defs>
-    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
-      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#27272A" stroke-width="0.6" opacity="0.45"/>
-    </pattern>
-    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#FAFAFA" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FAFAFA" stop-opacity="0.7"/>
-      <stop offset="100%" stop-color="#FAFAFA" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="divider-clip"><rect x="36" y="53" width="828" height="2"/></clipPath>
-  </defs>
-  <rect x="0.5" y="0.5" width="899" height="219" rx="14" fill="#09090B" stroke="#27272A" stroke-width="1"/>
-  <rect x="1" y="1" width="898" height="218" rx="13" fill="url(#grid)" opacity="0.55"/>
-  <line x1="36" y1="54" x2="864" y2="54" stroke="#27272A" stroke-width="1"/>
-  <g clip-path="url(#divider-clip)"><rect class="scan" x="0" y="53" width="160" height="2" fill="url(#sweep)"/></g>
-
-  <text x="36" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.8" fill="#71717A">NUST · COMPUTER SCIENCE · ISLAMABAD</text>
-
-  <circle class="dot" cx="680" cy="30" r="3.5" fill="#FAFAFA"/>
-  <text x="692" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#A1A1AA">OPEN TO INTERNSHIPS</text>
-
-  <text class="title" x="36" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-1.0" fill="#FAFAFA">Muhammad Suleman Tariq</text>
-  <text class="sub" x="36" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#A1A1AA">Software Developer · BS Computer Science at NUST · Class of 2029</text>
-  <text class="sub" x="36" y="184" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#71717A">Full-stack development · Game development · Computer vision</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="208" viewBox="0 0 900 208" role="img">
+<title>Muhammad Suleman Tariq</title>
+<rect x="0.5" y=".5" width="899" height="207" rx="12" fill="#0B0C0F" stroke="#2A2D33"/>
+<g transform="translate(710 103)">
+<defs>
+  <radialGradient id="halo">
+    <stop stop-color="#8c9bb6" stop-opacity=".36"/><stop offset="1" stop-color="#7589ab" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="sun" cx=".29" cy=".21" r=".82">
+    <stop stop-color="#fff"/><stop offset=".32" stop-color="#d0d4de"/>
+    <stop offset=".69" stop-color="#707987"/><stop offset=".93" stop-color="#232832"/>
+    <stop offset="1" stop-color="#171921"/>
+  </radialGradient>
+</defs>
+<style>
+@keyframes breathe {50%{opacity:.38}}
+.light {animation:breathe 4.8s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.light{animation:none}}
+</style>
+<circle class="light" r="168" fill="url(#halo)"/>
+<g transform="rotate(-24)" fill="none" stroke="#87909F">
+  <ellipse rx="178" ry="62" opacity=".27"/>
+  <ellipse rx="145" ry="43" opacity=".48"/>
+  <ellipse rx="115" ry="28" opacity=".7"/>
+  <circle r="55" fill="url(#sun)" stroke="#d6dce7" stroke-opacity=".45"/>
+  <path d="M-115 0a115 28 0 0 0 230 0" stroke="#e3e8ee"/>
+  <path d="M-145 0a145 43 0 0 0 290 0" stroke="#adb9cd" opacity=".8"/>
+  <g stroke="none" fill="#f7faff">
+    <circle cx="115" r="4"/>
+    <circle cx="-116" cy="25.8" r="3"/><circle cx="142.4" cy="37.2" r="2.5"/>
+  </g>
+</g>
+<path d="M-83-72v16m-8-8h16m180 101v10m-5-5h10" stroke="#dce3ee"/>
+</g><circle cx="36" cy="34" r="4" fill="#F6F7F9" class="light"/><text x="50" y="39" text-anchor="start" font-family="Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="400" fill="#F6F7F9">OPEN TO INTERNSHIPS</text><text x="32" y="99" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" fill="#F6F7F9">Muhammad Suleman Tariq</text><text x="32" y="139" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#F6F7F9">Software Developer</text><text x="32" y="172" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#C6C9D0">BS Computer Science  ·  NUST  ·  Class of 2029</text>
 </svg>

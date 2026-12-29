@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="52" viewBox="0 0 132 52" role="img">
+<title>DukaanOS source</title>
+<rect x="0.5" y=".5" width="128" height="51" rx="12" fill="#111317" stroke="#2A2D33"/>
+<path d="M8 6l-6 6 6 6m8-12 6 6-6 6M14 3l-4 18" transform="translate(10 17) scale(0.7083)" fill="none" stroke="#F6F7F9" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/><text x="34" y="31" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#F6F7F9">Source</text>
+</svg>

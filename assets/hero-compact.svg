@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="198" viewBox="0 0 400 198" role="img">
+<title>Muhammad Suleman Tariq</title>
+<rect x="0.5" y=".5" width="399" height="197" rx="12" fill="#0B0C0F" stroke="#2A2D33"/>
+<g transform="translate(328 37) scale(.34)">
+<defs>
+  <radialGradient id="halo">
+    <stop stop-color="#8c9bb6" stop-opacity=".36"/><stop offset="1" stop-color="#7589ab" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="sun" cx=".29" cy=".21" r=".82">
+    <stop stop-color="#fff"/><stop offset=".32" stop-color="#d0d4de"/>
+    <stop offset=".69" stop-color="#707987"/><stop offset=".93" stop-color="#232832"/>
+    <stop offset="1" stop-color="#171921"/>
+  </radialGradient>
+</defs>
+<style>
+@keyframes breathe {50%{opacity:.38}}
+.light {animation:breathe 4.8s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.light{animation:none}}
+</style>
+<circle class="light" r="168" fill="url(#halo)"/>
+<g transform="rotate(-24)" fill="none" stroke="#87909F">
+  <ellipse rx="178" ry="62" opacity=".27"/>
+  <ellipse rx="145" ry="43" opacity=".48"/>
+  <ellipse rx="115" ry="28" opacity=".7"/>
+  <circle r="55" fill="url(#sun)" stroke="#d6dce7" stroke-opacity=".45"/>
+  <path d="M-115 0a115 28 0 0 0 230 0" stroke="#e3e8ee"/>
+  <path d="M-145 0a145 43 0 0 0 290 0" stroke="#adb9cd" opacity=".8"/>
+  <g stroke="none" fill="#f7faff">
+    <circle cx="115" r="4"/>
+    <circle cx="-116" cy="25.8" r="3"/><circle cx="142.4" cy="37.2" r="2.5"/>
+  </g>
+</g>
+<path d="M-83-72v16m-8-8h16m180 101v10m-5-5h10" stroke="#dce3ee"/>
+</g><circle cx="24" cy="34" r="4" fill="#F6F7F9" class="light"/><text x="38" y="39" text-anchor="start" font-family="Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="400" fill="#F6F7F9">OPEN TO INTERNSHIPS</text><text x="20" y="94" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#F6F7F9">Muhammad Suleman Tariq</text><text x="20" y="131" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#F6F7F9">Software Developer</text><text x="20" y="165" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#C6C9D0">BS Computer Science  ·  NUST  ·  Class of 2029</text>
+</svg>
