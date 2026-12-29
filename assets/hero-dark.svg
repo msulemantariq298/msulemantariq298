@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Muhammad Suleman Tariq — Computer Science student at NUST, Full-Stack and Systems Developer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Muhammad Suleman Tariq — Software developer and BS Computer Science student at NUST">
   <style>
     @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
     @keyframes fadeUp { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
@@ -31,6 +31,6 @@
   <text x="692" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#A1A1AA">OPEN TO INTERNSHIPS</text>
 
   <text class="title" x="36" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-1.0" fill="#FAFAFA">Muhammad Suleman Tariq</text>
-  <text class="sub" x="36" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#A1A1AA">Computer Science student at NUST · Full-Stack &amp; Systems Developer</text>
-  <text class="sub" x="36" y="184" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#71717A">Building web apps, endpoint security tools, and networked systems.</text>
+  <text class="sub" x="36" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#A1A1AA">Software Developer · BS Computer Science at NUST · Class of 2029</text>
+  <text class="sub" x="36" y="184" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#71717A">Full-stack development · Game development · Computer vision</text>
 </svg>

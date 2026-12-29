@@ -41,7 +41,7 @@ def write_svg(name: str, mode: str, content: str) -> None:
 
 def render_hero(t: dict) -> str:
     return f"""
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Muhammad Suleman Tariq — Computer Science student at NUST, Full-Stack and Systems Developer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Muhammad Suleman Tariq — Software developer and BS Computer Science student at NUST">
   <style>
     @keyframes pulseDot {{ 0%, 100% {{ opacity: 1; }} 50% {{ opacity: 0.25; }} }}
     @keyframes fadeUp {{ from {{ opacity: 0; transform: translateY(4px); }} to {{ opacity: 1; transform: translateY(0); }} }}
@@ -74,8 +74,8 @@ def render_hero(t: dict) -> str:
   <text x="692" y="34" font-family="{FONT_MONO}" font-size="11" letter-spacing="1.4" fill="{t['muted']}">OPEN TO INTERNSHIPS</text>
 
   <text class="title" x="36" y="112" font-family="{FONT_SANS}" font-size="38" font-weight="700" letter-spacing="-1.0" fill="{t['ink']}">Muhammad Suleman Tariq</text>
-  <text class="sub" x="36" y="146" font-family="{FONT_SANS}" font-size="17" font-weight="500" fill="{t['muted']}">Computer Science student at NUST · Full-Stack &amp; Systems Developer</text>
-  <text class="sub" x="36" y="184" font-family="{FONT_MONO}" font-size="12.5" fill="{t['subtle']}">Building web apps, endpoint security tools, and networked systems.</text>
+  <text class="sub" x="36" y="146" font-family="{FONT_SANS}" font-size="17" font-weight="500" fill="{t['muted']}">Software Developer · BS Computer Science at NUST · Class of 2029</text>
+  <text class="sub" x="36" y="184" font-family="{FONT_MONO}" font-size="12.5" fill="{t['subtle']}">Full-stack development · Game development · Computer vision</text>
 </svg>
 """
 
@@ -169,14 +169,14 @@ def render_footer(t: dict) -> str:
 
 
 PROJECTS = [
-    ("p-dukaanos", "CYE 2026 FINALIST · FINTECH", "DukaanOS", "Urdu voice notes & handwritten slips turned", "into validated PostgreSQL debits and credits.", ["Next.js", "PostgreSQL", "Ed25519", "AI"]),
-    ("p-usb", "SYSTEMS & SECURITY · LOCAL", "USB-Analyzer", "USB event console & file scans flagging fast", "input bursts by interval without logging keys.", ["Python", "FastAPI", "SQLite", "WebSockets"]),
-    ("p-nusoc", "86 SOCIETIES · 16 SCHOOLS", "NuSoc", "NUST directory to browse societies by interest,", "open recruitment drives, and campus calendar.", ["Next.js", "TypeScript", "Tailwind"]),
-    ("p-velora", "FULL-STACK · IN PROGRESS", "Velora", "Interactive bracelet designer in React that", "updates pricing live as shoppers choose beads.", ["Next.js", "React", "TypeScript", "Supabase"]),
-    ("p-madni", "COMPUTER NETWORKS · LIVE", "Madni Mehfil", "Web app keeping recitations in sync across", "phones connected to the same Wi-Fi network.", ["Web", "Networking", "Vercel"]),
-    ("p-traffic", "AI · COMPUTER VISION", "Traffic Conflict Analysis", "Python pipeline flagging possible near misses", "in road footage for human safety review.", ["Python", "Computer Vision", "AI"]),
-    ("p-matchmaking", "JAVA · OBJECT-ORIENTED", "Multiplayer Matchmaking", "Java skill comparison checking whether two", "players can enter the same match queue.", ["Java", "OOP", "Data Structures"]),
-    ("p-tetris", "C++ · RAYLIB", "Tetris", "Game loop, collision checks, and score", "tracking built in C++ with raylib.", ["C++", "raylib", "Game Loop"]),
+    ("p-dukaanos", "CYE 2026 FINALIST · FINTECH", "DukaanOS", "Shopkeepers record sales in Urdu or photograph", "a handwritten slip to create a ledger entry.", ["Next.js", "PostgreSQL", "Ed25519", "AI"]),
+    ("p-usb", "SYSTEMS · LOCAL", "USB-Analyzer", "A local timeline of device connections, file checks", "and input alerts that keeps typed text private.", ["Python", "FastAPI", "SQLite", "WebSockets"]),
+    ("p-nusoc", "86 SOCIETIES · 16 SCHOOLS", "NuSoc", "NUST students can find societies by interest,", "check open roles and browse campus events.", ["Next.js", "TypeScript", "Tailwind"]),
+    ("p-velora", "FULL-STACK · E-COMMERCE", "Velora", "Interactive bracelet designer in React that", "updates pricing live as shoppers choose beads.", ["Next.js", "React", "TypeScript", "Supabase"]),
+    ("p-madni", "COMPUTER NETWORKS · LIVE", "Madni Mehfil", "Guests scan a QR code to join a recitation in sync", "with other phones on the same Wi-Fi network.", ["Web audio", "Networking", "Vercel"]),
+    ("p-traffic", "AI · COMPUTER VISION", "Traffic Conflict Analysis", "I tracked vehicles and corrected for camera motion", "to estimate speed from traffic footage.", ["Python", "OpenCV", "YOLO", "Docker"]),
+    ("p-matchmaking", "JAVA · OBJECT-ORIENTED", "Multiplayer Matchmaking", "I wrote the rating check that pairs players", "within each competitive queue’s allowed range.", ["Java", "OOP", "Data Structures"]),
+    ("p-tetris", "C++ · RAYLIB", "Tetris", "I built the game loop, collision checks and", "high score tracking in C++ with raylib.", ["C++", "raylib", "Game Loop"]),
 ]
 
 LINK_ICONS = {
