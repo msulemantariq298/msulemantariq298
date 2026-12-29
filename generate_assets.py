@@ -70,12 +70,12 @@ def render_hero(t: dict) -> str:
 
   <text x="36" y="34" font-family="{FONT_MONO}" font-size="11" letter-spacing="1.8" fill="{t['subtle']}">NUST · COMPUTER SCIENCE · ISLAMABAD</text>
 
-  <circle class="dot" cx="716" cy="30" r="3.5" fill="{t['ink']}"/>
-  <text x="728" y="34" font-family="{FONT_MONO}" font-size="11" letter-spacing="1.4" fill="{t['muted']}">OPEN TO COLLAB</text>
+  <circle class="dot" cx="680" cy="30" r="3.5" fill="{t['ink']}"/>
+  <text x="692" y="34" font-family="{FONT_MONO}" font-size="11" letter-spacing="1.4" fill="{t['muted']}">OPEN TO INTERNSHIPS</text>
 
   <text class="title" x="36" y="112" font-family="{FONT_SANS}" font-size="38" font-weight="700" letter-spacing="-1.0" fill="{t['ink']}">Muhammad Suleman Tariq</text>
   <text class="sub" x="36" y="146" font-family="{FONT_SANS}" font-size="17" font-weight="500" fill="{t['muted']}">Computer Science student at NUST · Full-Stack &amp; Systems Developer</text>
-  <text class="sub" x="36" y="184" font-family="{FONT_MONO}" font-size="12.5" fill="{t['subtle']}">Building production web apps, endpoint security tools, and networked systems.</text>
+  <text class="sub" x="36" y="184" font-family="{FONT_MONO}" font-size="12.5" fill="{t['subtle']}">Building web apps, endpoint security tools, and networked systems.</text>
 </svg>
 """
 
@@ -95,7 +95,7 @@ def render_link_card(label: str, sublabel: str, icon_path: str, t: dict) -> str:
 
 
 def project_micro_svg(slug: str, t: dict) -> tuple[str, str]:
-    """Return (css, svg_group) placed at top-right (348, 24) without overlapping text."""
+    """Return (css, svg_group) placed at top-right without overlapping text."""
     ink, muted, border = t["ink"], t["muted"], t["border"]
     if slug == "p-nusoc":
         css = "@keyframes nPulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } } .n1{animation:nPulse 3s ease-in-out 0s infinite} .n2{animation:nPulse 3s ease-in-out .6s infinite} .n3{animation:nPulse 3s ease-in-out 1.2s infinite} .n4{animation:nPulse 3s ease-in-out 1.8s infinite}"
@@ -116,6 +116,14 @@ def project_micro_svg(slug: str, t: dict) -> tuple[str, str]:
     if slug == "p-madni":
         css = "@keyframes pkt { 0% { transform: translateX(0px); opacity: 0; } 20%, 80% { opacity: 1; } 100% { transform: translateX(28px); opacity: 0; } } .pkt{animation:pkt 2.4s ease-in-out infinite}"
         g = f'<g transform="translate(344, 26)"><line x1="6" y1="8" x2="36" y2="8" stroke="{border}" stroke-width="1.3"/><circle cx="6" cy="8" r="3.5" fill="none" stroke="{ink}" stroke-width="1.3"/><circle cx="36" cy="8" r="3.5" fill="none" stroke="{ink}" stroke-width="1.3"/><circle class="pkt" cx="7" cy="8" r="2.2" fill="{ink}"/></g>'
+        return css, g
+    if slug == "p-traffic":
+        css = "@keyframes boxPing { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } } .tb{animation:boxPing 2.4s ease-in-out infinite}"
+        g = f'<g transform="translate(344, 22)" fill="none"><rect class="tb" x="2" y="2" width="16" height="14" rx="2" stroke="{ink}" stroke-width="1.3" stroke-dasharray="3 2"/><rect x="24" y="8" width="14" height="12" rx="2" stroke="{muted}" stroke-width="1.2"/><line x1="18" y1="9" x2="24" y2="14" stroke="{border}" stroke-width="1.2"/></g>'
+        return css, g
+    if slug == "p-tetris":
+        css = "@keyframes drop { 0%, 100% { transform: translateY(0px); opacity: 0.9; } 50% { transform: translateY(5px); opacity: 0.45; } } .tf{animation:drop 2.2s ease-in-out infinite}"
+        g = f'<g transform="translate(348, 16)"><g class="tf"><rect x="8" y="0" width="6" height="6" rx="1" fill="{ink}"/><rect x="2" y="6" width="6" height="6" rx="1" fill="{ink}"/><rect x="8" y="6" width="6" height="6" rx="1" fill="{ink}"/><rect x="14" y="6" width="6" height="6" rx="1" fill="{ink}"/></g><rect x="2" y="18" width="6" height="6" rx="1" fill="none" stroke="{muted}" stroke-width="1.1"/><rect x="8" y="18" width="6" height="6" rx="1" fill="none" stroke="{muted}" stroke-width="1.1"/><rect x="14" y="18" width="6" height="6" rx="1" fill="none" stroke="{muted}" stroke-width="1.1"/><rect x="20" y="18" width="6" height="6" rx="1" fill="{ink}" opacity="0.5"/></g>'
         return css, g
     # p-matchmaking
     css = "@keyframes pairL { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(6px); } } @keyframes pairR { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(-6px); } } .pl{animation:pairL 2.6s ease-in-out infinite} .pr{animation:pairR 2.6s ease-in-out infinite}"
@@ -139,7 +147,7 @@ def render_project_card(slug: str, tag: str, title: str, line1: str, line2: str,
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 184" width="440" height="184" role="img" aria-label="{escape(title)}">
   <style>{css} {REDUCED_MOTION}</style>
   <rect x="0.5" y="0.5" width="439" height="183" rx="14" fill="{t['card']}" stroke="{t['border']}" stroke-width="1"/>
-  <text x="24" y="30" font-family="{FONT_MONO}" font-size="10.5" letter-spacing="1.5" fill="{t['subtle']}">{escape(tag)}</text>
+  <text x="24" y="30" font-family="{FONT_MONO}" font-size="10.5" letter-spacing="1.4" fill="{t['subtle']}">{escape(tag)}</text>
   {micro}
   <text x="416" y="32" text-anchor="end" font-family="{FONT_MONO}" font-size="15" fill="{t['muted']}">&#x2197;</text>
   <text x="24" y="64" font-family="{FONT_SANS}" font-size="21" font-weight="700" letter-spacing="-0.4" fill="{t['ink']}">{escape(title)}</text>
@@ -161,12 +169,14 @@ def render_footer(t: dict) -> str:
 
 
 PROJECTS = [
-    ("p-nusoc", "FLAGSHIP · LIVE ON VERCEL", "NuSoc", "NUST society & campus hub built for student", "communities, events, and discovery.", ["Next.js", "TypeScript", "Tailwind", "Vercel"]),
-    ("p-dukaanos", "GDGOC NUST × CYE 2026 · FINTECH", "DukaanOS", "Zero-literacy financial compiler with SHA-256", "hash-chained double-entry Postgres ledgers.", ["Next.js", "PostgreSQL", "Ed25519", "AI"]),
-    ("p-usb", "SYSTEMS & SECURITY · ENDPOINT DEFENSE", "USB-Analyzer", "Real-time USB monitoring, BadUSB keystroke", "defense & malware inspection for Win/Linux.", ["Python", "FastAPI", "SQLite WAL", "WebSocket"]),
-    ("p-velora", "FULL-STACK · E-COMMERCE", "Velora", "Modern jewelry storefront, custom design", "builder, and full admin analytics dashboard.", ["Next.js", "TypeScript", "Supabase", "Zustand"]),
-    ("p-madni", "COMPUTER NETWORKS · LIVE ON VERCEL", "Madni Mehfil", "Networked web application engineered as part", "of Computer Networks coursework.", ["Web", "Networking", "Vercel"]),
-    ("p-matchmaking", "SYSTEMS · OBJECT-ORIENTED", "Multiplayer Matchmaking", "Console matchmaking engine simulating real-", "world skill & lobby pairing logic.", ["Java", "OOP", "Data Structures"]),
+    ("p-dukaanos", "CYE 2026 FINALIST · FINTECH", "DukaanOS", "Urdu voice notes & handwritten slips turned", "into validated PostgreSQL debits and credits.", ["Next.js", "PostgreSQL", "Ed25519", "AI"]),
+    ("p-usb", "SYSTEMS & SECURITY · LOCAL", "USB-Analyzer", "USB event console & file scans flagging fast", "input bursts by interval without logging keys.", ["Python", "FastAPI", "SQLite", "WebSockets"]),
+    ("p-nusoc", "86 SOCIETIES · 16 SCHOOLS", "NuSoc", "NUST directory to browse societies by interest,", "open recruitment drives, and campus calendar.", ["Next.js", "TypeScript", "Tailwind"]),
+    ("p-velora", "FULL-STACK · IN PROGRESS", "Velora", "Interactive bracelet designer in React that", "updates pricing live as shoppers choose beads.", ["Next.js", "React", "TypeScript", "Supabase"]),
+    ("p-madni", "COMPUTER NETWORKS · LIVE", "Madni Mehfil", "Web app keeping recitations in sync across", "phones connected to the same Wi-Fi network.", ["Web", "Networking", "Vercel"]),
+    ("p-traffic", "AI · COMPUTER VISION", "Traffic Conflict Analysis", "Python pipeline flagging possible near misses", "in road footage for human safety review.", ["Python", "Computer Vision", "AI"]),
+    ("p-matchmaking", "JAVA · OBJECT-ORIENTED", "Multiplayer Matchmaking", "Java skill comparison checking whether two", "players can enter the same match queue.", ["Java", "OOP", "Data Structures"]),
+    ("p-tetris", "C++ · RAYLIB", "Tetris", "Game loop, collision checks, and score", "tracking built in C++ with raylib.", ["C++", "raylib", "Game Loop"]),
 ]
 
 LINK_ICONS = {
